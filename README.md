@@ -68,6 +68,8 @@ print("CAF par décembre :", Counter(v[0] if v else "absent" for v in caf.values
 PYTHON
 ```
 
+Pour contrôler l’affichage, vérifier que les graphiques 2023 par âge, sexe et occupation du logement ont la même échelle (0 à 40 %) et un repère au taux global du territoire. Si un futur taux dépasse 40 %, ajuster ensemble les trois axes avant publication. Le tableau des taux communaux est trié sans rang individuel. Réexaminer à chaque millésime la précision de diffusion prévue par l’Insee. Pour le recensement, une proportion fondée sur moins de 50 unités de référence avant arrondi est masquée dans la fiche et exclue du classement et du commentaire local. Les effectifs restent consultables en détail. Ce seuil est un choix éditorial distinct des règles de diffusion de l’Insee et du seuil de 200 foyers utilisé pour les parts CAF.
+
 Relire aussi les textes des trois portraits territoriaux, le calculateur de seuils, les titres, les sources et les encadrés « Comment lire ce tableau ? ». Rechercher les anciens mois, années et chiffres dans le HTML **et** le JavaScript. Certaines mentions datées appartiennent aux archives et doivent rester en place.
 
 ## Comment valider puis publier ?
